@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>ADITYA OSINT | Advanced Mobile Number Lookup</title>
+  <!-- External Stylesheet (CSS) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Animated Matrix Background Layers -->
+  <div class="matrix-bg" id="matrixBg"></div>
+  <div class="glow-center"></div>
+
+  <!-- Main Application Container -->
+  <div class="container">
+    <div class="header">
+      <div class="logo">
+        <div class="logo-icon">🔍</div>
+        <div class="logo-text">ADITYA OSINT <\></div>
+      </div>
+      <p class="tagline">Advanced OSINT Lookup Tool</p>
+      <p class="owner">By Aditya </> </p>
+    </div>
+
+    <div class="search-card">
+      <h2 class="search-title">Mobile Number Lookup</h2>
+      <div class="input-group">
+        <input type="text" id="mobile" placeholder="Enter Mobile Number (e.g., 9976543210)" autocomplete="off">
+        <button onclick="window.lookupNumber()">
+          <span>🔍</span> Search
+        </button>
+      </div>
+      <p class="search-hint">Enter a 10-digit mobile number</p>
+    </div>
+
+    <div class="result-card" id="result"></div>
+
+    <div class="footer">
+      <p>Aditya OSINT Tool © @Aditya | Cyber intelligence interface</p>
+    </div>
+  </div>
+
+  <!-- External JavaScript Module -->
+  <script src="script.js"></script>
+</body>
+</html>
